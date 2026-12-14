@@ -1,0 +1,25 @@
+{
+  "name": "playwright-project",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "node scripts/run-cucumber.js @regression",
+    "test:sanity": "node scripts/run-cucumber.js @sanity",
+    "test:home-shopping": "node scripts/run-cucumber.js @home-shopping-navigation",
+    "test:home-shopping:spec": "playwright test tests/home-shopping-navigation.spec.js",
+    "test:forms-tables:spec": "playwright test tests/test.spec.js",
+    "test:regression": "node scripts/run-cucumber.js @regression",
+    "test:parallel": "node scripts/run-cucumber.js @regression",
+    "report": "node scripts/generate-report.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "multiple-cucumber-html-reporter": "^4.7.1"
+  }
+}
